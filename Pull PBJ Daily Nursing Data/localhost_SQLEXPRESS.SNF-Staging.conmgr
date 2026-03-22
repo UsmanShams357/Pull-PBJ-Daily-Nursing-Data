@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="localhost_SQLEXPRESS.SNF-Staging"
+  DTS:DTSID="{FD8AA3A0-3ED8-47C8-BEA7-B414FBF59681}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=LENOVO;Initial Catalog=SNF-Staging;Provider=SQLOLEDB.1;Integrated Security=SSPI;Auto Translate=False;Application Name=SSIS-Pull PBJ Daily Nursing Data-{FD8AA3A0-3ED8-47C8-BEA7-B414FBF59681}localhost\SQLEXPRESS.SNF-Staging;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
